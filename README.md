@@ -2,8 +2,7 @@
 
 Arcane Archer is a short HTML5 archery game set in an enchanted forest. Clear three stages with a shared quiver of twelve arrows. Hit a guardian's glowing crystal to trigger a slow-motion **Perfect Shot** and deal double damage.
 
-**Live Demo** · Coming with the first GitHub Pages deployment.
-<!-- After deployment, replace the line above with [Play Arcane Archer](PAGES_URL). -->
+**Live Demo:** [Play Arcane Archer](https://ahmaddinkaa.github.io/arcane-archer/)
 
 ![Aiming at the first guardian in The Glade](docs/screenshots/qa-stage-1-aim-desktop.png)
 
