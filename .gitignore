@@ -5,3 +5,4 @@ dist/
 .vite/
 *.log
 __pycache__/
+/Gameplay.mp4

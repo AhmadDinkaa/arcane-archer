@@ -4,9 +4,23 @@ Arcane Archer is a short HTML5 archery game set in an enchanted forest. Clear th
 
 **Live Demo:** [Play Arcane Archer](https://ahmaddinkaa.github.io/arcane-archer/)
 
-![Aiming at the first guardian in The Glade](docs/screenshots/qa-stage-1-aim-desktop.png)
+Arcane Archer supports mouse and touch on desktop and mobile, with layouts for both landscape and portrait play.
 
-[Portrait gameplay](docs/screenshots/qa-stage-2-aim-portrait.png) · [Landscape gameplay](docs/screenshots/qa-stage-2-aim-landscape.png) · [Perfect Shot against the final guardian](docs/screenshots/qa-perfect-boss.png)
+## Gameplay Video
+
+[**Watch Gameplay**](docs/media/gameplay.webm)
+
+## Screenshots
+
+### Landscape Mode
+
+<img src="docs/screenshots/qa-stage-2-aim-landscape.png" alt="Aiming over the stone pillar in landscape mode" width="100%">
+
+### Portrait Mode
+
+<p align="center">
+  <img src="docs/screenshots/qa-stage-2-aim-portrait.png" alt="Aiming at the second-stage guardians in portrait mode" width="330">
+</p>
 
 ## Gameplay
 
@@ -15,7 +29,7 @@ Arcane Archer is a short HTML5 archery game set in an enchanted forest. Clear th
 - Press **Esc** to cancel a draw. Press **R** or select the restart button to reset the run. **Play again** is available after victory or defeat.
 - Sound starts after the first interaction. Use the speaker button to toggle it.
 
-The game supports mouse and touch in portrait and landscape. Art, audio, and fonts are served with the game.
+Art, audio, and fonts are served with the game.
 
 ## Technology and architecture
 
