@@ -13,6 +13,8 @@ Explore an enchanted forest, defeat its guardians across three stages, and maste
 
 **Live Demo:** [▶ Play Now](https://ahmaddinkaa.github.io/arcane-archer/) · [Watch Gameplay](docs/media/gameplay.webm)
 
+**Published on PixelPunk:** [🎮 Play Arcane Archer](https://pixelpunk.studio/library/arcane-archer-fd89103c) — available for free on a third-party gaming platform with ad-supported monetization (published December 27, 2026).
+
 ---
 
 ## 📸 Screenshots
